@@ -1,0 +1,5 @@
+[
+ {"id": "windows", "name": "Icysell Windows", "desc": "Единый центр управления Windows: установка программ и драйверов, очистка, настройки и обучение.", "icon": "windows", "asset": "Icysell-Windows.zip", "exe": "Icysell-Windows.exe"},
+ {"id": "soon1", "name": "Новый продукт", "desc": "Следующий инструмент Icysell уже в разработке.", "icon": "box", "soon": true},
+ {"id": "soon2", "name": "Новый продукт", "desc": "Здесь появятся другие программы Icysell.", "icon": "grid", "soon": true}
+]
