@@ -1,8 +1,8 @@
-# Icysell — релизы
+# Icysell
 
-Скачать:
+Скачать последнюю версию:
 
-- [Icysell-Setup.exe](https://github.com/BONG-prod/Icysell-Releases/releases/latest/download/Icysell-Setup.exe) — установщик с лоадером
-- [Icysell-Windows.zip](https://github.com/BONG-prod/Icysell-Releases/releases/latest/download/Icysell-Windows.zip) — только Icysell Windows (распаковать и запустить `Icysell-Windows.exe`)
+- [**Icysell-Setup.exe**](https://github.com/BONG-prod/Icysell-Releases/releases/latest/download/Icysell-Setup.exe) — установщик (рекомендуется)
+- [Icysell-Windows.zip](https://github.com/BONG-prod/Icysell-Releases/releases/latest/download/Icysell-Windows.zip) — только Icysell Windows, без лаунчера
 
-Папка `api/` служит для обновлений программы.
+Все версии: [Releases](https://github.com/BONG-prod/Icysell-Releases/releases)
